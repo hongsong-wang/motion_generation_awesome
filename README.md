@@ -33,3 +33,6 @@ This is the first work that models temporal consitency for text-to-motion genera
 This is the first work thats finetune diffusion-based text-to-motion models with a differentiable reward, and introduce self-refinement preference learning to fine-tune a pre-trained retrieval model for preference evaluation without human-annotated preference pairs.
 ![EasyTune pipeline](images/ScreenShot_2026-12-25_193250_588.png)
 
+# [BiMoGen: Bidirectional Motion-Text Generation via Unified Masked Discrete Diffusion](https://arxiv.org/pdf/2609.35407), NeurIPS, 2026, [Code](https://github.com/wengwanjiang/BiMoGen), [Demo](https://wengwanjiang.github.io/BiMoGen-Page/)
+
+
