@@ -23,3 +23,4 @@ This is our first work for text-to-motion generation, which studies preference o
 
 # [ReAlign: Text-to-Motion Generation via Step-Aware Reward-Guided Alignment](https://arxiv.org/pdf/2511.19217), AAAI, 2026, [Code](https://github.com/wengwanjiang/ReAlign), [Demo](https://wengwanjiang.github.io/ReAlign-page/)
 This is the first work to leverage a motion-text retrieval model to improve motion generation at inference time. We propose ReAlign, which comprises a step-aware reward model and a reward-guided sampling strategy to improve text-motion alignment.
+![ReAlign pipeline](images/ScreenShot_2026-12-25_192309_104.png)
