@@ -1,4 +1,4 @@
-#  [Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/)
+#  [Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/), [Github](https://github.com/hongsong-wang/motion_generation_awesome/)
 Representive papers of our groups for human motion generation, including human motion prediction, text-to-motion generation, music-to-dance generation.
 
 # [PVRED: A Position-Velocity Recurrent Encoder-Decoder for Human Motion Prediction](https://arxiv.org/abs/1906.06514), TIP, 2021
