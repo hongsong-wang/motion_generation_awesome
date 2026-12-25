@@ -13,3 +13,6 @@ This is the first paradigm for velocity-to-velocity motion synthesis. This work 
 This is the first few works for controllable dance generation, and the first work that models dance style, e.g., dance genere, dance style description. We study the important yet underexplored task of controllable dance generation and propose a style-guided motion diffusion to address it.
 ![Style-Guided Motion Diffusion](images/ScreenShot_2026-12-25_190253_404.png)
 
+# [PAMD: Plausibility-Aware Motion Diffusion Model for Long Dance Generation](https://arxiv.org/pdf/2505.20056), VI, 2026, [Code](https://github.com/mucunzhuzhu/PAMD), [Demo](https://mucunzhuzhu.github.io/PAMD-page/)
+This is the first work that models physical plausibility for dance generation, and provide benchmarks for both music-to-dance generation and long dance generation. 
+![PAMD pipeline](images/ScreenShot_2026-12-25_191039_237.png)
