@@ -16,3 +16,6 @@ This is the first few works for controllable dance generation, and the first wor
 # [PAMD: Plausibility-Aware Motion Diffusion Model for Long Dance Generation](https://arxiv.org/pdf/2505.20056), VI, 2026, [Code](https://github.com/mucunzhuzhu/PAMD), [Demo](https://mucunzhuzhu.github.io/PAMD-page/)
 This is the first work that models physical plausibility for dance generation, and provide benchmarks for both music-to-dance generation and long dance generation. 
 ![PAMD pipeline](images/ScreenShot_2026-12-25_191039_237.png)
+
+# [SoPo: Text-to-Motion Generation Using Semi-Online Preference Optimization](https://arxiv.org/pdf/2412.05095), NeurIPS, 2025, [Code](https://github.com/Xiaofeng-Tan/SoPO), [Demo](https://xiaofeng-tan.github.io/projects/SoPo/)
+This is our first work for text-to-motion generation, which studies preference optimization for text-to-motion. 
