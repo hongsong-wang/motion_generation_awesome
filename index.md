@@ -46,7 +46,6 @@ If you find these works useful, please cite them:
   year    = {2021},
   volume  = {30},
   pages   = {6096--6106},
-  doi     = {10.1109/TIP.2021.3089380}
 }
 
 @article{wang2022velocity,
@@ -56,7 +55,6 @@ If you find these works useful, please cite them:
   volume  = {124},
   pages   = {108424},
   year    = {2022},
-  doi     = {10.1016/j.patcog.2021.108424}
 }
 
 @article{wang2026controllable,
@@ -64,7 +62,6 @@ If you find these works useful, please cite them:
   author  = {Wang, Hongsong and Zhu, Ying and Geng, Xin and Wang, Liang},
   journal = {Machine Intelligence Research},
   year    = {2026},
-  doi     = {10.1007/s11633-026-1641-1}
 }
 
 @article{wang2026pamd,
@@ -77,7 +74,6 @@ If you find these works useful, please cite them:
   volume  = {4},
   number  = {1},
   pages   = {20},
-  doi     = {10.1007/s44267-026-00123-3}
 }
 
 @inproceedings{tan2025sopo,
@@ -103,7 +99,6 @@ If you find these works useful, please cite them:
   number    = {13},
   pages     = {10621--10629},
   year      = {2026},
-  doi       = {10.1609/aaai.v40i13.38035}
 }
 
 @article{wang2026temporalconsistency,
@@ -115,7 +110,6 @@ If you find these works useful, please cite them:
   volume  = {4},
   number  = {1},
   pages   = {7},
-  doi     = {10.1007/s44267-026-00110-8}
 }
 
 @inproceedings{tan2026easytune,
