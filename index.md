@@ -37,4 +37,4 @@ This is the first work thats finetune diffusion-based text-to-motion models with
 This is the first work for bidirectional motion-text generation based on discrete diffusion, and also the first work that applies self-correction for motion generation. We formulate text-to-motion and motion-to-text under a shared bidirectional architecture of unified masked discrete diffusion.
 ![Bidirectional Motion-Text Generation pipeline](images/ScreenShot_2026-12-25_193548_836.png)
 
-If you find these works useful, please cite them.
+**If you find these works useful, please cite them.**
