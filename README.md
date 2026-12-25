@@ -29,4 +29,7 @@ This is the first work to leverage a motion-text retrieval model to improve moti
 This is the first work that models temporal consitency for text-to-motion generation, and integrates cyclic temporal alignment constraints into discrete representation learning.
 ![Temporal consistency pipeline](images/ScreenShot_2026-12-25_192736_247.png)
 
+# [EasyTune: Efficient Step-Aware Fine-Tuning for Diffusion-Based Motion Generation](https://arxiv.org/pdf/2602.07967), ICLR, 2026, [Code](https://github.com/Xiaofeng-Tan/MotionRFT), [Demo](https://xiaofeng-tan.github.io/projects/MotionRFT/)
+This is the first work thats finetune diffusion-based text-to-motion models with a differentiable reward, and introduce self-refinement preference learning to fine-tune a pre-trained retrieval model for preference evaluation without human-annotated preference pairs.
+![EasyTune pipeline](images/ScreenShot_2026-12-25_193250_588.png)
 
