@@ -4,3 +4,5 @@ Representive papers of our groups for human motion generation, including human m
 # [PVRED: A Position-Velocity Recurrent Encoder-Decoder for Human Motion Prediction](https://arxiv.org/abs/1906.06514), TIP, 2021
 This was the first work to use temporal positional encoding for human motion prediction and, to the best of our knowledge, the second work to adopt quaternion representations for joint angles. Our work was submitted to CVPR 2019, ICCV 2019 (receiving one borderline and two weak accept reviews), and CVPR 2020. Unfortunately, it was rejected on all three occasions.
 ![Position-Velocity RED pipeline](images/ScreenShot_2026-12-25_182536_290.png)
+
+# [![velocity-to-velocity motion prediction pipeline](images/ScreenShot_2026-12-25_184700_720.png)
