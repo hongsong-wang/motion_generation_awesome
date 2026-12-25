@@ -6,3 +6,4 @@ This was the first work to use temporal positional encoding for human motion pre
 ![Position-Velocity RED pipeline](images/ScreenShot_2026-12-25_182536_290.png)
 
 # ![velocity-to-velocity motion prediction pipeline](images/ScreenShot_2026-12-25_184700_720.png)
+This was the first paradigm for velocity-to-velocity motion synthesis. This work was conducted in 2019. Unfortunately, it was rejected by both IEEE Transactions on Cybernetics and IEEE Transactions on Image Processing. Fortunately, it was eventually published in Pattern Recognition in 2022.
