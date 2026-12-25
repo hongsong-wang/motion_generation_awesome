@@ -34,5 +34,7 @@ This is the first work thats finetune diffusion-based text-to-motion models with
 ![EasyTune pipeline](images/ScreenShot_2026-12-25_193250_588.png)
 
 # [BiMoGen: Bidirectional Motion-Text Generation via Unified Masked Discrete Diffusion](https://arxiv.org/pdf/2609.35407), NeurIPS, 2026, [Code](https://github.com/wengwanjiang/BiMoGen), [Demo](https://wengwanjiang.github.io/BiMoGen-Page/)
+This is the first work for bidirectional motion-text generation based on discrete diffusion, and also the first work that applies self-correction for motion generation. We formulate text-to-motion and motion-to-text under a shared bidirectional architecture of unified masked discrete diffusion.
+![Bidirectional Motion-Text Generation pipeline](images/ScreenShot_2026-12-25_193548_836.png)
 
 
