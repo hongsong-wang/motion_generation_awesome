@@ -136,4 +136,3 @@ If you find these works useful, please cite them:
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026}
 }
-```
