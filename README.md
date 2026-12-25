@@ -24,3 +24,9 @@ This is our first work for text-to-motion generation, which studies preference o
 # [ReAlign: Text-to-Motion Generation via Step-Aware Reward-Guided Alignment](https://arxiv.org/pdf/2511.19217), AAAI, 2026, [Code](https://github.com/wengwanjiang/ReAlign), [Demo](https://wengwanjiang.github.io/ReAlign-page/)
 This is the first work to leverage a motion-text retrieval model to improve motion generation at inference time. We propose ReAlign, which comprises a step-aware reward model and a reward-guided sampling strategy to improve text-motion alignment.
 ![ReAlign pipeline](images/ScreenShot_2026-12-25_192309_104.png)
+
+# [Temporal Consistency-Aware Text-to-Motion Generation](https://arxiv.org/pdf/2602.18057), VI, 2026, [Code](https://github.com/Giat995/TCA-T2M/), [Demo](https://giat995.github.io/video_vis/)
+This is the first work that models temporal consitency for text-to-motion generation, and integrates cyclic temporal alignment constraints into discrete representation learning.
+![Temporal consistency pipeline](images/ScreenShot_2026-12-25_192736_247.png)
+
+
